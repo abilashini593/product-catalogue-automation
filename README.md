@@ -48,8 +48,6 @@ product-catalogue-automation/
 │   ├── test_matching.py
 │   ├── test_updates.py
 │   └── test_validation.py
-├── logs/
-│   └── automation.log
 ├── config.py
 ├── requirements.txt
 └── README.md
